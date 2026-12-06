@@ -29,7 +29,7 @@ Despite its comprehensive capabilities, OPC UA is not overly complex, as demonst
 * MachineIdentifier (string)
 * OilPressure (double)
 
-The defacto standard to model something in OPC UA are NodeSet2 XML files, and there are a variaty of tools to generate them. We are going to use the free [Siemens OPC UA Modeling Editor (SiOME)]([https://support.industry.siemens.com/cs/document/109755133/siemens-opc-ua-modeling-editor-(siome)?dti=0&dl=en&lc=de-DE](https://support.industry.siemens.com/cs/document/109755133/siemens-opc-ua-modeling-editor-(siome)?dti=0&dl=en&lc=de-DE)). SiOME is an Windows application that can be downloaded for free after registration and don't need an installation. Let's walk through the steps:
+The defacto standard to model something in OPC UA are NodeSet2 XML files, and there are a variaty of tools to generate them. We are going to use the free [Siemens OPC UA Modeling Editor (SiOME)](<https://support.industry.siemens.com/cs/document/109755133/siemens-opc-ua-modeling-editor-(siome)?dti=0&dl=en&lc=de-DE>). SiOME is an Windows application that can be downloaded for free after registration and don't need an installation. Let's walk through the steps:
  
 1. Adding a Namespace
 
